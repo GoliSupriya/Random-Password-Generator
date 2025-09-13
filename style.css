@@ -1,0 +1,23 @@
+body{
+    background-color: aquamarine;
+}
+
+#title{
+    margin-top: 250px;
+    text-align: center;
+}
+
+button{
+    width: 100px;
+    height: 40px;
+    margin-top: 20px;
+    margin-left: 700px;
+    background-color: brown;
+    color: white;
+    border:none;
+    border-radius: 8px;
+}
+
+#password{
+    text-align: center;
+}
